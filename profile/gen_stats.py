@@ -24,7 +24,8 @@ from theme import (FAINT, SKY, SOFT, TEXT, W, esc, frame, prompt, rule, save,
 LEVELS = {"NONE": "#161C28", "FIRST_QUARTILE": "#17337F", "SECOND_QUARTILE": "#2450C8",
           "THIRD_QUARTILE": "#3B86F0", "FOURTH_QUARTILE": "#6CC4FF"}
 LANG_COLORS = ["#2F5FE8", "#4DB5FF", "#1E40AF", "#8FD0FF", "#6366F1", "#0EA5E9", "#A9C4F5", "#475569"]
-SKIP_LANGS = {"Dockerfile", "Makefile", "Shell", "Batchfile", "PowerShell", "Procfile"}
+# Fora do gráfico: arquivos de configuração e Java (que não faz parte da stack do perfil).
+SKIP_LANGS = {"Java", "HCL", "Dockerfile", "Makefile", "Shell", "Batchfile", "PowerShell", "Procfile"}
 MONTHS = "jan fev mar abr mai jun jul ago set out nov dez".split()
 WEEKDAYS = "domingo segunda terça quarta quinta sexta sábado".split()
 
