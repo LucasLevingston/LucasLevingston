@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-labelledby="t"><title id="t">Lucas Levingston, Desenvolvedor Full-Stack. Produtos web completos com React, Next.js e Node.js.</title><style>text{font-family:'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif}.m{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace}.a{animation:a 15s ease-in-out infinite alternate}.b{animation:b 19s ease-in-out infinite alternate}.i1,.i2,.i3{animation:in .9s ease-out both}.i2{animation-delay:.2s}.i3{animation-delay:.45s}.bar{transform-box:fill-box;animation:bar 1.4s ease-out both .3s}.c{animation:c 1.1s steps(1) infinite}@keyframes a{to{transform:translate(80px,34px)}}@keyframes b{to{transform:translate(-100px,-24px)}}@keyframes in{from{opacity:0;transform:translateY(8px)}}@keyframes bar{from{transform:scaleX(0)}}@keyframes c{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2F5FE8"/><stop offset="1" stop-color="#4DB5FF"/></linearGradient></defs>
+
+<defs>
+<clipPath id="k"><rect width="880" height="250" rx="18"/></clipPath>
+<filter id="f" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="50"/></filter>
+<pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#DCE8F5" stroke-opacity=".05"/></pattern>
+</defs>
+<g clip-path="url(#k)"><rect width="880" height="250" fill="#050608"/><rect width="880" height="250" fill="url(#p)"/>
+<g filter="url(#f)"><circle class="a" cx="640" cy="30" r="120" fill="#2F5FE8" opacity=".5"/><circle class="b" cx="840" cy="230" r="105" fill="#4DB5FF" opacity=".26"/></g></g>
+<rect x=".5" y=".5" width="879" height="249" rx="18" fill="none" stroke="#DCE8F5" stroke-opacity=".14"/>
+<g class="i1"><g transform="translate(-6 -10) scale(.25)"><path fill="#4DB5FF" d="M297 256h31q31 0 31 31v323q0 31 31 31h43q31 0 17 27L372 807l20-41q14-29-17-29h-78q-31 0-31-31V287q0-31 31-31z"/><path fill="#1E40AF" d="M680 307 560 510q-15 26-15 56v227q0 31 31 31h207q31 0 31-31v-7q0-31-31-31H666q-31 0-31-31V437q0-31 12-58z"/></g></g>
+<g class="i2"><text x="264" y="98" font-size="46" fill="#E6EEF7" font-weight="700" text-anchor="start" letter-spacing="-.5">Lucas Levingston</text>
+<text x="266" y="134" font-size="22" fill="url(#g)" font-weight="600" text-anchor="start" >Desenvolvedor Full-Stack</text><rect class="bar" x="266" y="148" width="120" height="3" rx="1.5" fill="url(#g)"/></g>
+<g class="i3"><text x="266" y="181" font-size="16" fill="#93A1B3" font-weight="400" text-anchor="start" >Produtos web completos com React, Next.js e Node.js</text>
+<text class="m" x="266" y="209" font-size="13" fill="#6B788A"><tspan fill="#4DB5FF">~</tspan> Patos (PB), Brasil · trabalho remoto<tspan class="c" fill="#4DB5FF"> ▍</tspan></text></g>
+</svg>
